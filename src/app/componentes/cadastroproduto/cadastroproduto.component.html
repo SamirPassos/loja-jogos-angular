@@ -1,0 +1,22 @@
+<div class="container mt-4">
+  <h2>
+    {{ produto.id ? 'Editar Produto' : 'Cadastrar Produto' }}
+  </h2>
+
+  <form (ngSubmit)="salvarProduto()">
+    <div class="mb-3">
+      <label class="form-label">Nome do Produto</label>
+      <input
+        type="text"
+        class="form-control"
+        [(ngModel)]="produto.produto"
+        name="produto"
+        required
+      />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Descrição</label>
+      <textarea
+        class="form-control"
+        [(ngModel)]="produ
